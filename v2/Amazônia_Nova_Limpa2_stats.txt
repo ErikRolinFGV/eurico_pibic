@@ -1,0 +1,12 @@
+=== Relatório de Estatísticas de Limpeza (Amazônia_Nova_Limpa2) ===
+1) Início: linhas=14810, colunas=39
+   - Linhas com nome vazio (após normalização): 0
+2) Agrupamento por nome normalizado: total_grupos=13059
+   - Grupos com duplicidade de nome: 1109
+   - Linhas dentro desses grupos: 2860
+3) Deduplicação por links (comparando Facebook/Twitter/Instagram/YouTube/Site):
+   - Linhas antes: 14810
+   - Linhas depois: 13980
+   - Removidas (mesma assinatura de links): 830
+   - Grupos (mesmo nome) que permaneceram com múltiplos registros (links distintos): 582
+   - Total de registros dentro desses grupos: 1503
